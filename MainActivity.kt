@@ -38,7 +38,7 @@ class MainActivity : AppCompatActivity() {
             ContextCompat.startForegroundService(this, svc)
             startOverlayService()
         } else {
-            Toast.makeText(this, "Захват экрана отклонён", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, "تم رفض التقاط الشاشة", Toast.LENGTH_SHORT).show()
         }
     }
 
