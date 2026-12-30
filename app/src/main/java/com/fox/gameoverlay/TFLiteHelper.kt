@@ -19,23 +19,12 @@ class TFLiteHelper(context: Context) : AutoCloseable {
 
     companion object {
         private const val TAG = "TFLiteHelper"
-        const val INPUT_SIZE = 300
-        const val NUM_CLASSES = 90
-        const val NUM_BOXES = 10
-        const val SCORE_THRESHOLD = 0.45f
+        const val INPUT_SIZE = 640
+        const val NUM_CLASSES = 1
+        const val NUM_BOXES = 8400
+        const val SCORE_THRESHOLD = 0.35f
 
-        private val LABELS = arrayOf(
-            "person","bicycle","car","motorcycle","airplane","bus","train","truck","boat",
-            "traffic light","fire hydrant","stop sign","parking meter","bench","bird","cat",
-            "dog","horse","sheep","cow","elephant","bear","zebra","giraffe","backpack",
-            "umbrella","handbag","tie","suitcase","frisbee","skis","snowboard","sports ball",
-            "kite","baseball bat","baseball glove","skateboard","surfboard","tennis racket",
-            "bottle","wine glass","cup","fork","knife","spoon","bowl","banana","apple",
-            "sandwich","orange","broccoli","carrot","hot dog","pizza","donut","cake","chair",
-            "couch","potted plant","bed","dining table","toilet","tv","laptop","mouse",
-            "remote","keyboard","cell phone","microwave","oven","toaster","sink","refrigerator",
-            "book","clock","vase","scissors","teddy bear","hair drier","toothbrush"
-        )
+        private val LABELS = arrayOf("head")
     }
 
     private var interpreter: Interpreter? = null
@@ -58,7 +47,7 @@ class TFLiteHelper(context: Context) : AutoCloseable {
 
     init {
         try {
-            val model = FileUtil.loadMappedFile(context, "ssd_mobilenet.tflite")
+            val model = FileUtil.loadMappedFile(context, "weights_int8.tflite")
             val options = Interpreter.Options().apply {
                 setNumThreads(4)
             }
