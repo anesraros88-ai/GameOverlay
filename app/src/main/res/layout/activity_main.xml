@@ -10,29 +10,29 @@
         android:id="@+id/btnStart"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Запустить оверлей" />
+        android:text="تشغيل الأوفرلاي" />
 
     <Button
         android:id="@+id/btnStop"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Остановить" />
+        android:text="إيقاف" />
 
     <Button
         android:id="@+id/btnSettings"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Настройки" />
+        android:text="الإعدادات" />
 
     <Button
         android:id="@+id/btnAccessibility"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Включить Accessibility" />
+        android:text="تفعيل Accessibility" />
 
     <Button
         android:id="@+id/btnFloatingMenu"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Плавающее меню" />
+        android:text="القائمة العائمة" />
 </LinearLayout>
